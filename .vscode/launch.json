@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "ucll.softwareCraftsmanshipExercises.Main",
+            "projectName": "softwareCraftsmanshipExercises"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-SoftwareCraftsmanshipExercisesApplication<softwareCraftsmanshipExercises>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "ucll.softwareCraftsmanshipExercises.SoftwareCraftsmanshipExercisesApplication",
+            "projectName": "softwareCraftsmanshipExercises",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
