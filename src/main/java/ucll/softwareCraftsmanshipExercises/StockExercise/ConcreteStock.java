@@ -1,4 +1,4 @@
-package ucll.softwareCraftsmanshipExercises;
+package ucll.softwareCraftsmanshipExercises.StockExercise;
 
 import java.util.ArrayList;
 import java.util.List;

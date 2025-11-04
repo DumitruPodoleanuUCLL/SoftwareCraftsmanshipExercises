@@ -2,6 +2,20 @@
     "configurations": [
         {
             "type": "java",
+            "name": "Client",
+            "request": "launch",
+            "mainClass": "ucll.softwareCraftsmanshipExercises.GameController.Client",
+            "projectName": "softwareCraftsmanshipExercises"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "ucll.softwareCraftsmanshipExercises.StockExercise.Main",
+            "projectName": "softwareCraftsmanshipExercises"
+        },
+        {
+            "type": "java",
             "name": "Main",
             "request": "launch",
             "mainClass": "ucll.softwareCraftsmanshipExercises.Main",

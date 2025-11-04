@@ -1,4 +1,4 @@
-package ucll.softwareCraftsmanshipExercises;
+package ucll.softwareCraftsmanshipExercises.StockExercise;
 
 public interface Stock {
     void addInvestor(Investor investor);

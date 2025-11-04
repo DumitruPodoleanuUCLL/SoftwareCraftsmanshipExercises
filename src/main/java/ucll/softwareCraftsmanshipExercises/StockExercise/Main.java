@@ -1,4 +1,4 @@
-package ucll.softwareCraftsmanshipExercises;
+package ucll.softwareCraftsmanshipExercises.StockExercise;
 
 public class Main {
     public static void main(String[] args) {

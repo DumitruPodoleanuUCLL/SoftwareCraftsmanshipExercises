@@ -1,4 +1,4 @@
-package ucll.softwareCraftsmanshipExercises;
+package ucll.softwareCraftsmanshipExercises.StockExercise;
 
 public class IndividualInvestor implements Investor {
     private String name;
